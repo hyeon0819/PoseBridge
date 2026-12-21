@@ -13,8 +13,8 @@ Kyungpook National University, South Korea
 
 [![NeurIPS](https://img.shields.io/badge/NeurIPS-2026-6f42c1.svg)](https://openreview.net/forum?id=GqheFyyPQn)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.11497-b31b1b.svg)](https://arxiv.org/abs/2605.11497)
-[![Project Page](https://img.shields.io/badge/Project%20Page-PoseBridge-2ea44f.svg)](https://hyeon0819.github.io/PoseBridge/)
 [![Poster](https://img.shields.io/badge/Poster-View-orange.svg)](https://neurips.cc/media/PosterPDFs/NeurIPS%202026/154017.png)
+[![Project Page](https://img.shields.io/badge/Project%20Page-PoseBridge-2ea44f.svg)](https://hyeon0819.github.io/PoseBridge/)
 
 
 **TL;DR:** Skeleton coordinates keep motion, but can lose the cues that tell actions apart. PoseBridge preserves those cues inside the pose estimator and carries them into zero-shot recognition.
